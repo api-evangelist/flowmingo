@@ -64,5 +64,188 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Flowmingo is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://flowmingo.ai
+Flowmingo AI is a free AI hiring platform for recruiters, offering an AI interviewer that conducts unlimited AI‑driven interviews in over 60 languages. Recruiters receive recordings, transcripts, and scored evaluations. The platform includes CV evaluation, skills tests, and a full applicant tracking system at no per‑candidate fee, serving high‑volume hiring teams, agencies, and BPOs worldwide.
+
+**Areas:** AI · Recruiting · Hiring · Interviewer · Company
+
+## Flowmingo on APIs.io
+
+Everything profiled for Flowmingo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/flowmingo/](https://apis.io/providers/flowmingo/)** — or go straight to one of the APIs or properties below.
+
+### APIs (20)
+
+- [Flowmingo Approvals API](https://apis.io/apis/flowmingo/flowmingo-approvals-api/) — The Approvals API from Flowmingo, for approvals.
+- [Flowmingo Ask our data API](https://apis.io/apis/flowmingo/flowmingo-ask-our-data-api/) — The Ask our data API from Flowmingo, for ask our data.
+- [Flowmingo Assessments API](https://apis.io/apis/flowmingo/flowmingo-assessments-api/) — The Assessments API from Flowmingo, for assessments.
+- [Flowmingo ATS: Greenhouse API](https://apis.io/apis/flowmingo/flowmingo-ats-greenhouse-api/) — The ATS: Greenhouse API from Flowmingo, for ats: greenhouse.
+- [Flowmingo ATS: Recruitee API](https://apis.io/apis/flowmingo/flowmingo-ats-recruitee-api/) — The ATS: Recruitee API from Flowmingo, for ats: recruitee.
+- [Flowmingo ATS: Zoho Recruit API](https://apis.io/apis/flowmingo/flowmingo-ats-zoho-recruit-api/) — The ATS: Zoho Recruit API from Flowmingo, for ats: zoho recruit.
+- [Flowmingo Candidate reviews API](https://apis.io/apis/flowmingo/flowmingo-candidate-reviews-api/) — The Candidate reviews API from Flowmingo, for candidate reviews.
+- [Flowmingo CV re-evaluation API](https://apis.io/apis/flowmingo/flowmingo-cv-re-evaluation-api/) — The CV re-evaluation API from Flowmingo, for cv re-evaluation.
+- [Flowmingo Email sequences API](https://apis.io/apis/flowmingo/flowmingo-email-sequences-api/) — The Email sequences API from Flowmingo, for email sequences.
+- [Flowmingo Events API](https://apis.io/apis/flowmingo/flowmingo-events-api/) — The Events API from Flowmingo, for events.
+- [Flowmingo Hiring data API](https://apis.io/apis/flowmingo/flowmingo-hiring-data-api/) — The Hiring data API from Flowmingo, for hiring data.
+- [Flowmingo Hiring projects API](https://apis.io/apis/flowmingo/flowmingo-hiring-projects-api/) — The Hiring projects API from Flowmingo, for hiring projects.
+- [Flowmingo Interview recordings API](https://apis.io/apis/flowmingo/flowmingo-interview-recordings-api/) — The Interview recordings API from Flowmingo, for interview recordings.
+- [Flowmingo Interview sets API](https://apis.io/apis/flowmingo/flowmingo-interview-sets-api/) — The Interview sets API from Flowmingo, for interview sets.
+- [Flowmingo Invitations API](https://apis.io/apis/flowmingo/flowmingo-invitations-api/) — The Invitations API from Flowmingo, for invitations.
+- [Flowmingo Pipeline API](https://apis.io/apis/flowmingo/flowmingo-pipeline-api/) — The Pipeline API from Flowmingo, for pipeline.
+- [Flowmingo Tracking links API](https://apis.io/apis/flowmingo/flowmingo-tracking-links-api/) — The Tracking links API from Flowmingo, for tracking links.
+- [Flowmingo Account API](https://apis.io/apis/flowmingo/flowmingo-account-api/) — The Account API from Flowmingo, for account.
+- [Flowmingo Flowmingo API](https://apis.io/apis/flowmingo/flowmingo-flowmingo-api-api/) — The Flowmingo API API from Flowmingo, for flowmingo api.
+- [Flowmingo Scheduler API](https://apis.io/apis/flowmingo/flowmingo-scheduler-api/) — The Scheduler API from Flowmingo, for scheduler.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Flowmingo Webhooks](https://apis.io/asyncapis/flowmingo/flowmingo-webhooks/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [flowmingo-mcp.yml](https://apis.io/servers/flowmingo/flowmingo-mcp-yml/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Flowmingo Agentic Access](https://apis.io/agentic-access/flowmingo/flowmingo-agentic-access/)
+
+#### JSON Schema (28)
+
+The data models the API reads and writes.
+
+- [AddApplicationDto](https://apis.io/schemas/flowmingo/flowmingo-add-application-dto/)
+- [AddNoteDto](https://apis.io/schemas/flowmingo/flowmingo-add-note-dto/)
+- [AddToCollectionDto](https://apis.io/schemas/flowmingo/flowmingo-add-to-collection-dto/)
+- [AskDataDto](https://apis.io/schemas/flowmingo/flowmingo-ask-data-dto/)
+- [BoostJobPostDto](https://apis.io/schemas/flowmingo/flowmingo-boost-job-post-dto/)
+- [CreateAiInterviewApiDto](https://apis.io/schemas/flowmingo/flowmingo-create-ai-interview-api-dto/)
+- [CreateCvEvaluationApiDto](https://apis.io/schemas/flowmingo/flowmingo-create-cv-evaluation-api-dto/)
+- [CreateIsetDto](https://apis.io/schemas/flowmingo/flowmingo-create-iset-dto/)
+- [CreateProjectApiDto](https://apis.io/schemas/flowmingo/flowmingo-create-project-api-dto/)
+- [CreateRolePlayApiDto](https://apis.io/schemas/flowmingo/flowmingo-create-role-play-api-dto/)
+- [CreateShowcaseApiDto](https://apis.io/schemas/flowmingo/flowmingo-create-showcase-api-dto/)
+- [CreateSkillTestApiDto](https://apis.io/schemas/flowmingo/flowmingo-create-skill-test-api-dto/)
+- [CreateTechnicalTestApiDto](https://apis.io/schemas/flowmingo/flowmingo-create-technical-test-api-dto/)
+- [CreateTrackingLinkApiDto](https://apis.io/schemas/flowmingo/flowmingo-create-tracking-link-api-dto/)
+- [GreenhouseRequestErrorsDto](https://apis.io/schemas/flowmingo/flowmingo-greenhouse-request-errors-dto/)
+- [GreenhouseSendTestDto](https://apis.io/schemas/flowmingo/flowmingo-greenhouse-send-test-dto/)
+- [MoveStageDto](https://apis.io/schemas/flowmingo/flowmingo-move-stage-dto/)
+- [RateDto](https://apis.io/schemas/flowmingo/flowmingo-rate-dto/)
+- [RecordingCreateRequestDto](https://apis.io/schemas/flowmingo/flowmingo-recording-create-request-dto/)
+- [RecordingUploadsRequestDto](https://apis.io/schemas/flowmingo/flowmingo-recording-uploads-request-dto/)
+- [RecruiteeSendCandidateDto](https://apis.io/schemas/flowmingo/flowmingo-recruitee-send-candidate-dto/)
+- [SendInvitesCreateDto](https://apis.io/schemas/flowmingo/flowmingo-send-invites-create-dto/)
+- [SetProjectStateDto](https://apis.io/schemas/flowmingo/flowmingo-set-project-state-dto/)
+- [ShortlistDto](https://apis.io/schemas/flowmingo/flowmingo-shortlist-dto/)
+- [UnpublishJobPostDto](https://apis.io/schemas/flowmingo/flowmingo-unpublish-job-post-dto/)
+- …and 3 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Flowmingo Context](https://apis.io/jsonld/flowmingo/flowmingo-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Flowmingo API Rules](https://apis.io/rules/flowmingo/flowmingo-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Flowmingo Authentication](https://apis.io/security/flowmingo/flowmingo-authentication/)
+- [Flowmingo Domain Security](https://apis.io/security/flowmingo/flowmingo-domain-security/)
+- [Flowmingo Trust Center](https://apis.io/security/flowmingo/flowmingo-trust-center/)
+- [Flowmingo Vulnerability Disclosure](https://apis.io/security/flowmingo/flowmingo-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Flowmingo Plans Pricing](https://apis.io/plans/flowmingo/flowmingo-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://flowmingo.ai)
+- [Documentation](https://flowmingo.ai/integration/mcp)
+- [Pricing](https://flowmingo.ai/pricing)
+- [Sign up](https://team.flowmingo.ai/company/sign-up)
+- [Support](https://support.flowmingo.ai/)
+- [Blog](https://flowmingo.ai/blog)
+- [Security](https://flowmingo.ai/security)
+- [Compliance](https://flowmingo.ai/security)
+- [Terms of service](https://flowmingo.ai/terms-of-service)
+- [Privacy policy](https://flowmingo.ai/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 37.3** — thin · rubric 0.30.0 · scored 2026-12-05
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.3 |
+| Contract quality | 32.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 68.1 |
+
+**Agent readiness 49.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | documented (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/flowmingo/](https://apis.io/providers/flowmingo/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Flowmingo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/flowmingo/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
