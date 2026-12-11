@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Flowmingo AI is a free AI hiring platform for recruiters, offering an AI interviewer that conducts unlimited AI‑driven interviews in over 60 languages. Recruiters receive recordings, transcripts, and scored evaluations. The platform includes CV evaluation, skills tests, and a full applicant tracking system at no per‑candidate fee, serving high‑volume hiring teams, agencies, and BPOs worldwide.
+Flowmingo is a free AI hiring platform for recruiters, offering AI‑driven interview automation, CV evaluation, skills testing, and an applicant tracking system. Backed by Y Combinator and serving thousands of recruiting teams worldwide, it provides unlimited AI interviews in 60+ languages with recordings, transcripts, and scored evaluations, all at no per‑candidate fee.
 
-**Areas:** AI · Recruiting · Hiring · Interviewer · Company
+**Areas:** AI Interviewer · Recruiting · Hiring Platform · Applicant Tracking · Free
 
 ## Flowmingo on APIs.io
 
@@ -74,6 +74,7 @@ Everything profiled for Flowmingo is published on APIs.io rather than in this re
 
 ### APIs (20)
 
+- [Flowmingo Account API](https://apis.io/apis/flowmingo/flowmingo-account-api/) — The Account API from Flowmingo, for account.
 - [Flowmingo Approvals API](https://apis.io/apis/flowmingo/flowmingo-approvals-api/) — The Approvals API from Flowmingo, for approvals.
 - [Flowmingo Ask our data API](https://apis.io/apis/flowmingo/flowmingo-ask-our-data-api/) — The Ask our data API from Flowmingo, for ask our data.
 - [Flowmingo Assessments API](https://apis.io/apis/flowmingo/flowmingo-assessments-api/) — The Assessments API from Flowmingo, for assessments.
@@ -91,7 +92,6 @@ Everything profiled for Flowmingo is published on APIs.io rather than in this re
 - [Flowmingo Invitations API](https://apis.io/apis/flowmingo/flowmingo-invitations-api/) — The Invitations API from Flowmingo, for invitations.
 - [Flowmingo Pipeline API](https://apis.io/apis/flowmingo/flowmingo-pipeline-api/) — The Pipeline API from Flowmingo, for pipeline.
 - [Flowmingo Tracking links API](https://apis.io/apis/flowmingo/flowmingo-tracking-links-api/) — The Tracking links API from Flowmingo, for tracking links.
-- [Flowmingo Account API](https://apis.io/apis/flowmingo/flowmingo-account-api/) — The Account API from Flowmingo, for account.
 - [Flowmingo Flowmingo API](https://apis.io/apis/flowmingo/flowmingo-flowmingo-api-api/) — The Flowmingo API API from Flowmingo, for flowmingo api.
 - [Flowmingo Scheduler API](https://apis.io/apis/flowmingo/flowmingo-scheduler-api/) — The Scheduler API from Flowmingo, for scheduler.
 
